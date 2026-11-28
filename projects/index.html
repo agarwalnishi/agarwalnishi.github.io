@@ -59,15 +59,15 @@
         <h2>SpecSeek</h2>
         <p class="kind">Retrieval-augmented assistant for electronic datasheets</p>
         <p>Ask a question about a component and get an answer with the datasheet page it came from. Built around retrieval quality: chunk sizes were benchmarked on an evaluation set, and questions outside the datasheets are refused before the language model is called.</p>
-        <ul class="chips"><li>Python</li><li>FastAPI</li><li>FAISS</li><li>sentence-transformers</li><li>PyMuPDF</li><li>Llama 3</li></ul>
+        <ul class="chips"><li>Python</li><li>FastAPI</li><li>FAISS</li><li>sentence-transformers</li><li>PyMuPDF</li><li>Llama 3.2</li></ul>
         <div class="proj-actions">
           <a class="btn btn-ink" href="/projects/specseek/">Read the case study</a>
         </div>
       </div>
       <div class="proj-side">
-        <div><b>84%</b><span>retrieval hit rate@4, up from 68%</span></div>
-        <div><b>4 of 5</b><span>out-of-scope questions correctly refused</span></div>
-        <div><b>0</b><span>re-indexing on re-upload, thanks to a hash-based cache</span></div>
+        <div><b>76%</b><span>retrieval hit rate@4, best of three chunk sizes</span></div>
+        <div><b>5 / 5</b><span>out-of-scope questions refused, 0 of 25 refused wrongly</span></div>
+        <div><b>0.1 s</b><span>to re-open a known datasheet, down from about 40 s</span></div>
       </div>
     </article>
 

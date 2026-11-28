@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Snip | Nishi Agarwal</title>
+  <title>Snip | Nishi Agarwal</title>
   <meta name="description" content="Snip case study: a FastAPI URL shortener whose Redis cache cut p95 redirect latency from 300 ms to 13 ms.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,7 +26,7 @@
     </div>
   </header>
 
-    <div class="page-head">
+  <div class="page-head">
     <div class="wrap">
       <p class="crumbs"><a href="/">Home</a> / <a href="/projects/">Projects</a> / Snip</p>
       <h1>Snip</h1>
@@ -112,11 +112,12 @@
     </section>
 
     <section class="block">
-      <h2>Quality</h2>
-      <div class="cols-3">
-        <div class="card ink"><span class="label">Integration tests</span><span class="num">24</span><p>Run against real PostgreSQL and Redis, clean state for every test.</p></div>
-        <div class="card"><span class="label">Continuous integration</span><p>GitHub Actions runs ruff and the full test suite on every push and pull request.</p></div>
-        <div class="card"><span class="label">Built in the open</span><p>Eight phases, each merged through its own pull request with a written description.</p><p><a href="https://github.com/agarwalnishi/Snip">View the repository</a></p></div>
+      <h2>Reliability and quality</h2>
+      <div class="cols-2">
+        <div class="card ink"><span class="label">Integration tests</span><span class="num">26</span><p>Run against real PostgreSQL and Redis, with a clean state for every test.</p></div>
+        <div class="card"><span class="label">Survives a Redis outage</span><p>If Redis goes down, lookups fall back to PostgreSQL and click counting is skipped, so redirects keep working. A test simulates the outage.</p></div>
+        <div class="card"><span class="label">Live metrics</span><p>A <code>/metrics</code> endpoint reports cache hits, misses, 404s and the live hit ratio in Prometheus format, shared across all workers through Redis.</p></div>
+        <div class="card"><span class="label">Continuous integration</span><p>GitHub Actions runs ruff and the full test suite on every push and pull request. Every feature was merged through its own pull request.</p><p><a href="https://github.com/agarwalnishi/Snip">View the repository</a></p></div>
       </div>
     </section>
 
